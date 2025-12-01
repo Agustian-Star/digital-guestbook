@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #2342ced2; /* Fallback color */
+    background-image: linear-gradient(
+            rgba(37, 122, 148, 0.849),
+            /* Warna gradient dan opasitas */ rgba(16, 81, 179, 0.3)
+                /* Warna gradient dan opasitas */
+        ),
+        url(/img/underwater3.jpg); /* Gambar latar belakang */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    padding: 20px;
+    padding-bottom: 40px; /* Add padding at the bottom */
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px; /* Sesuaikan padding sesuai kebutuhan */
+}
+
+.logo-container {
+    flex: 1;
+}
+
+.logo-container .logo {
+    height: 90px;
+    width: auto;
+}
+
+.selamat {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    flex: 2;
+    font-size: 18px;
+}
+
+.selamat h2 {
+    margin: 0;
+    font-size: 18px; /* Sesuaikan ukuran font */
+}
+
+.app-name {
+    flex: 1;
+    text-align: right;
+    font-size: 20px; /* Sesuaikan ukuran font */
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: row;
+    flex: 1;
+    gap: 20px; /* Gap between columns */
+    overflow: hidden;
+}
+
+.form-left {
+    flex: 2;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #ffffffe3; /* White background for the form */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto; /* Allow vertical scrolling */
+}
+
+.form-right {
+    flex: 1;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: #ffffffe3; /* White background for the camera section */
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow-y: auto; /* Allow vertical scrolling */
+}
+
+.form-row {
+    display: flex;
+    flex-direction: row;
+    gap: 20px; /* Gap between form groups */
+    margin-bottom: 20px;
+}
+
+.form-group {
+    flex: 1;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #004d40; /* Darker cyan color */
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #b2dfdb; /* Light cyan border */
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+/* Add to your existing CSS */
+
+.camera-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.camera-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    background-color: #f1f8e9; /* Light green background */
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#capture {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #007bff; /* Darker cyan color */
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#capture:hover {
+    background-color: #0056b3; /* Lighter cyan color */
+}
+
+#photoPreview {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#photoPreviewImg {
+    max-width: 100%;
+    height: 300px;
+    border-radius: 10px;
+}
+
+/* CSS untuk tombol Kirim */
+.form-group button[type="submit"] {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 10px 35px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.form-group button[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.quote-container blockquote {
+    font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+        sans-serif;
+    font-style: italic;
+    text-align: center;
+    font-size: 1.2em;
+    color: #ffffff; /* Text Color */
+    background: linear-gradient(
+        135deg,
+        #1a73e8,
+        #00bfff
+    ); /* Gradient Background */
+    border-left: 5px solid #1a73e8;
+    padding: 10px 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s;
+}
+
+.quote-container p {
+    margin: 0;
+}
+
+/* CSS untuk tombol Logout */
+.logout-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+.logout-button:hover {
+    background-color: #0056b3;
+}

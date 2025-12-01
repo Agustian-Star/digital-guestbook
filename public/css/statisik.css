@@ -1,0 +1,96 @@
+.chart-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.chart-legend {
+    word-wrap: break-word; /* Memecah kata yang terlalu panjang */
+}
+
+.chart-box {
+    width: 45%;
+    padding: 20px;
+    box-shadow: 0px 0px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    background-color: #fff;
+    word-wrap: break-word;
+    margin-bottom: 20px; /* Pindahkan margin-bottom ke sini untuk konsistensi */
+}
+
+/* Penyesuaian untuk ukuran heading */
+h1,
+h2 {
+    font-family: "Arial", sans-serif;
+    color: #4a4a4a;
+}
+
+h1 {
+    font-size: 32px; /* Tambahkan ukuran untuk h1 */
+}
+
+h2 {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 24px;
+}
+
+/* Responsif untuk canvas */
+canvas {
+    max-width: 100%;
+    height: auto; /* Menjaga proporsi gambar */
+}
+
+/* Penataan legend */
+.legend {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 5px; /* Ruang antara item legend */
+}
+
+.legend li {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.legend-color {
+    width: 15px;
+    height: 15px;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+/* Penataan tabel */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table,
+th,
+td {
+    border: 1px solid #ddd;
+}
+
+th,
+td {
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* Responsif untuk tabel */
+@media (max-width: 768px) {
+    .chart-box {
+        width: 100%; /* Tampilkan chart-box dengan lebar penuh di perangkat kecil */
+    }
+}

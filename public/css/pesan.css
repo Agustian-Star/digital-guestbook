@@ -1,0 +1,30 @@
+/* Styling untuk tabel pesan */
+.pesan-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.pesan-table thead {
+    background-color: #f4f4f4;
+}
+
+.pesan-table th, .pesan-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.pesan-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+.badge-danger {
+    background-color: red;
+    color: white;
+    padding: 3px 7px;
+    border-radius: 50%;
+    font-size: 12px;
+    margin-left: 10px;
+}
+
